@@ -1,0 +1,11 @@
+{
+ "kind": "dt",
+ "vectors": 10000,
+ "answered": 7263,
+ "agree_bmv2_sklearn": 7263,
+ "agree_bmv2_mirror": 7263,
+ "agree_mirror_sklearn": 10000,
+ "anomalous_share": 0.5883,
+ "seconds": 324.0,
+ "agreement_pct": 100.0
+}

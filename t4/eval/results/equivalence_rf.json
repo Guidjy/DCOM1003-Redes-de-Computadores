@@ -1,0 +1,12 @@
+{
+ "kind": "rf",
+ "vectors": 10000,
+ "answered": 7312,
+ "agree_bmv2_sklearn": 7312,
+ "agree_bmv2_mirror": 7312,
+ "agree_mirror_sklearn": 10000,
+ "anomalous_share": 0.7309,
+ "seconds": 321.3,
+ "disagreements_mean_proba": [],
+ "agreement_pct": 100.0
+}

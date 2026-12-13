@@ -1,0 +1,64 @@
+{
+ "dt": {
+  "params": {
+   "max_depth": 6,
+   "min_samples_leaf": 50
+  },
+  "threshold": 0.9,
+  "features": [
+   "c2s_pkts",
+   "s2c_pkts",
+   "c2s_bytes64",
+   "s2c_bytes64",
+   "c2s_syn",
+   "c2s_rst",
+   "c2s_fin",
+   "s2c_synack",
+   "http_req",
+   "http_resp",
+   "distinct_dports",
+   "distinct_sports",
+   "win_age_ms",
+   "pkt_asym",
+   "unanswered_req"
+  ],
+  "conditions": 22,
+  "sklearn": "1.9.1",
+  "mirror_agreement": 15101,
+  "mirror_vectors": 15101,
+  "test_snap_f1": 0.9917,
+  "p4_lines": 96
+ },
+ "rf": {
+  "params": {
+   "n_estimators": 5,
+   "max_depth": 6,
+   "min_samples_leaf": 20,
+   "max_features": 0.5
+  },
+  "threshold": 0.58,
+  "features": [
+   "c2s_pkts",
+   "s2c_pkts",
+   "c2s_bytes64",
+   "s2c_bytes64",
+   "c2s_syn",
+   "c2s_rst",
+   "c2s_fin",
+   "s2c_synack",
+   "http_req",
+   "http_resp",
+   "distinct_dports",
+   "distinct_sports",
+   "win_age_ms",
+   "pkt_asym",
+   "unanswered_req"
+  ],
+  "conditions": 157,
+  "sklearn": "1.9.1",
+  "mirror_agreement": 15101,
+  "mirror_vectors": 15101,
+  "test_snap_f1": 0.9946,
+  "p4_lines": 646
+ }
+}

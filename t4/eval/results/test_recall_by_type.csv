@@ -1,0 +1,7 @@
+attack_type,dt,rf
+ack_flood,1.0,1.0
+conn_exhaustion,1.0,1.0
+http_flood,1.0,1.0
+port_scan,1.0,1.0
+rst_flood,1.0,1.0
+syn_flood,1.0,1.0

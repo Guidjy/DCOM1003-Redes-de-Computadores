@@ -1,0 +1,3 @@
+,snap_precision,snap_recall,snap_f1,snap_f1_unweighted,win_precision,win_recall,win_f1,win_benign_false_block,conditions
+dt,0.9997,0.9422,0.9701,0.9752,0.9877,1.0,0.9938,0.006,25.0
+rf,0.9999,0.9795,0.9896,0.9918,0.9959,1.0,0.9979,0.002,140.0
