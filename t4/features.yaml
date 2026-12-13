@@ -1,0 +1,28 @@
+# Ordered feature list: the single source of truth for feature names and order.
+# Used by ml/p4gen.py (features_t / report_t structs in p4/features.p4),
+# topo/controller.py (digest decoding, CSV columns) and the training notebook.
+#
+# All 17 are always computed by the switch. A trained model may use a subset
+# (recorded in ml/models/*.meta.json); the order here never changes.
+#
+# kind: counter = stored per host per window in a register
+#       age     = derived from the window start timestamp
+#       derived = computed from counters at classification time
+features:
+  - c2s_pkts         # F1  any TCP packet from the client
+  - s2c_pkts         # F2  any TCP packet to the client
+  - c2s_bytes64      # F3  client bytes >> 6 (raw byte count stored, shifted when read)
+  - s2c_bytes64      # F4  server bytes >> 6
+  - c2s_syn          # F5  SYN set, ACK clear
+  - c2s_pure_ack     # F6  ACK only (no SYN/FIN/RST), zero payload
+  - c2s_rst          # F7  RST set, client side
+  - c2s_fin          # F8  FIN set, client side
+  - s2c_synack       # F9  SYN and ACK set, server side
+  - s2c_rst          # F10 RST set, server side
+  - http_req         # F11 client payload starts with GET /POST/HEAD/PUT
+  - http_resp        # F12 server payload starts with HTTP
+  - distinct_dports  # F13 new destination port this window (bucket = port mod 1024)
+  - distinct_sports  # F14 new source port this window (bucket = port mod 1024)
+  - win_age_ms       # F15 (now - window_start) >> 10
+  - pkt_asym         # F16 sat(F1 - F2)
+  - unanswered_req   # F17 sat(F11 - F12)
